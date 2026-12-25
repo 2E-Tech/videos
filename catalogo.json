@@ -1,0 +1,20 @@
+{
+  "videos": [
+    {
+      "pasta": "placa-de-video",
+      "titulo": "Reparo de placa de vídeo",
+      "descricao": "Tela preta e riscos na imagem. A câmera térmica mostra onde está o curto, e só o componente queimado é trocado.",
+      "data": "2026-12-25",
+      "duracao": 30,
+      "tamanhoMB": 72
+    },
+    {
+      "pasta": "notebook",
+      "titulo": "Conserto de notebook",
+      "descricao": "O notebook não liga. A energia é seguida pela placa até o ponto em que ela para, e a peça com defeito é trocada.",
+      "data": "2026-12-25",
+      "duracao": 31.2,
+      "tamanhoMB": 70
+    }
+  ]
+}

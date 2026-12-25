@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vídeos da 2E Tech</title>
+<meta name="description" content="Como funciona o reparo de placa de vídeo e de notebook, do defeito até ligar de novo. 2E Tech, assistência técnica em Goiânia.">
+<meta name="theme-color" content="#0d141d">
+<link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+<link rel="canonical" href="https://2e-tech.github.io/videos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="2E Tech">
+<meta property="og:title" content="Vídeos da 2E Tech">
+<meta property="og:description" content="Do defeito até ligar de novo, em 30 segundos.">
+<meta property="og:url" content="https://2e-tech.github.io/videos/">
+<meta property="og:image" content="https://2e-tech.github.io/videos/imagens/compartilhar.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --noite: #0d141d;
+    --marinho: #141c27;
+    --cobre: #bd6e33;
+    --laranja: #e08a45;
+    --texto: #eef2f6;
+    --suave: #a9b4c2;
+    --titulo: Bahnschrift, "Barlow Condensed", "Avenir Next Condensed", "Roboto Condensed", "sans-serif-condensed", "Arial Narrow", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--noite); color: var(--texto); font: 1.0625rem/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  h1, h2 { margin: 0; font-family: var(--titulo); font-stretch: condensed; font-weight: 700; text-transform: uppercase; line-height: 1.02; text-wrap: balance; }
+  p { margin: 0; }
+  a { color: var(--laranja); text-underline-offset: .2em; }
+  :focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; border-radius: 4px; }
+
+  .botao { display: inline-block; padding: .7rem 1.25rem; border-radius: 6px; background: var(--laranja); color: var(--marinho); font-weight: 700; text-decoration: none; }
+  .botao:hover { background: #eda064; }
+
+  /* A placa ocupa o topo. No computador, o texto entra na área livre à direita da logo. */
+  header { position: relative; }
+  header .placa { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 0 50%; }
+  header .texto { padding: 1.5rem 1.25rem 0; }
+  h1 { font-size: clamp(2.6rem, 11vw, 4.6rem); }
+  header p { margin: .7rem 0 1.3rem; color: var(--suave); max-width: 32ch; }
+
+  main { padding: 2.5rem 1.25rem 0; }
+  #videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 370px)); justify-content: center; gap: 4rem clamp(2rem, 7vw, 6rem); min-height: 60vh; }
+  article { position: relative; padding-top: 2.6rem; scroll-margin-top: 1rem; }
+  /* Trilha com anel, como na logo: liga o topo da página a cada vídeo. */
+  article::before { content: ""; position: absolute; left: 2.2rem; top: 0; width: 3px; height: 2.6rem; background: linear-gradient(var(--noite), var(--cobre)); }
+  article::after { content: ""; position: absolute; left: calc(2.2rem - 6px); top: calc(2.6rem - 8px); width: 15px; height: 15px; border: 3px solid var(--cobre); border-radius: 50%; background: var(--noite); }
+  video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 14px; background: #05080c; box-shadow: 0 0 0 1px #2b3645, 0 24px 60px -20px #000; }
+  h2 { position: relative; margin-top: 1.4rem; font-size: 2rem; }
+  article p { position: relative; margin-top: .5rem; color: var(--suave); }
+  .acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.3rem; margin-top: 1.1rem; }
+  .acoes .botao { background: none; color: var(--texto); box-shadow: inset 0 0 0 2px var(--cobre); }
+  .acoes .botao:hover { background: var(--cobre); color: #fff; }
+
+  .chamada { margin: 5rem -1.25rem 0; padding: 3.5rem 1.25rem; background: var(--marinho); text-align: center; }
+  .chamada h2 { margin: 0; font-size: clamp(2rem, 7vw, 3rem); }
+  .chamada p { margin: .6rem 0 1.5rem; color: var(--suave); }
+  footer { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.6rem; padding: 1.6rem 1.25rem 2.2rem; background: var(--marinho); color: var(--suave); font-size: .95rem; }
+  footer a { color: inherit; }
+
+  @media (min-width: 900px) {
+    header .placa { height: clamp(400px, 36vw, 560px); object-position: 50% 50%; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+    header .texto { position: absolute; left: 45%; right: 5%; top: 50%; transform: translateY(-50%); padding: 0; }
+    h1 { font-size: clamp(3rem, 4.9vw, 5.2rem); }
+    header p { margin: .5rem 0 1.1rem; font-size: 1.2rem; max-width: none; color: #cfd7e1; }
+    main { padding-top: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <img class="placa" src="imagens/fundo.jpg" width="2000" height="1000" alt="Logo da 2E Tech numa placa de circuito">
+  <div class="texto">
+    <h1>Como a gente conserta</h1>
+    <p>Do defeito até ligar de novo, em 30 segundos.</p>
+    <a class="botao" href="https://www.instagram.com/2e_tech/">Chamar no direct</a>
+  </div>
+</header>
+<main>
+  <section id="videos" aria-label="Vídeos">
+    <noscript><p>Para assistir por aqui, ative o JavaScript. Os vídeos também estão em <a href="https://github.com/2E-Tech/videos">github.com/2E-Tech/videos</a>.</p></noscript>
+  </section>
+  <section class="chamada">
+    <h2>Está com um aparelho parado?</h2>
+    <p>O orçamento é grátis, mesmo se você decidir não consertar.</p>
+    <a class="botao" href="https://www.instagram.com/2e_tech/">Chamar @2e_tech no direct</a>
+  </section>
+</main>
+<footer>
+  <span>2E Tech, Goiânia, GO</span>
+  <a href="https://github.com/2E-Tech/documentacao/blob/main/02-cliente/como-funciona.md">Como funciona o conserto</a>
+  <a href="https://github.com/2E-Tech">GitHub</a>
+</footer>
+<script type="module">
+  // A lista vem do catalogo.json. Para pôr um vídeo novo, use ferramentas/novo-video.mjs.
+  const lista = document.getElementById('videos');
+  const criar = (tag, dados, ...filhos) => {
+    const e = Object.assign(document.createElement(tag), dados);
+    e.append(...filhos);
+    return e;
+  };
+  try {
+    const resposta = await fetch('catalogo.json');
+    if (!resposta.ok) throw new Error(resposta.status);
+    const { videos } = await resposta.json();
+    for (const v of videos) {
+      const base = `${v.pasta}/${v.pasta}`;
+      const video = criar('video', { src: `${base}-leve.mp4`, poster: `${v.pasta}/capa.jpg`, preload: 'none', controls: true, playsInline: true });
+      video.setAttribute('controlslist', 'nodownload');
+      video.setAttribute('aria-label', v.titulo);
+      video.addEventListener('play', () => {
+        for (const outro of document.querySelectorAll('video')) if (outro !== video) outro.pause();
+      });
+      lista.append(criar('article', { id: v.pasta },
+        video,
+        criar('h2', {}, v.titulo),
+        criar('p', {}, v.descricao),
+        criar('div', { className: 'acoes' },
+          criar('a', { className: 'botao', href: `${base}-full-hd-60fps.mp4`, download: `2E Tech - ${v.titulo}.mp4` }, `Baixar em Full HD, ${v.tamanhoMB} MB`),
+          criar('a', { href: `https://github.com/2E-Tech/videos/tree/main/${v.pasta}#readme` }, 'Ver a ficha'))));
+    }
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  } catch {
+    lista.append(criar('p', {}, 'Não deu para carregar a lista agora. Os vídeos também estão em ',
+      criar('a', { href: 'https://github.com/2E-Tech/videos' }, 'github.com/2E-Tech/videos'), '.'));
+  }
+</script>
+</body>
+</html>
