@@ -2,3 +2,6 @@
 *.mp4 binary
 *.jpg binary
 *.webp binary
+# Ferramentas não contam como linguagem do repositório
+*.mjs linguist-vendored
+*.html linguist-vendored
